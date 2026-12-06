@@ -1,4 +1,7 @@
-FROM node:24.22.3-alpine
+FROM node:24.23.0-alpine
+
+# Alpine security fixes not yet in the node image
+RUN apk upgrade --no-cache
 
 WORKDIR /app
 
